@@ -19,6 +19,7 @@ export const routes: Routes = [
   { path: 'tenancies', component: TenanciesComponent },
   { path: 'payments', component: PaymentsComponent },
   { path: 'maintenance', component: MaintenanceComponent },
+  { path: 'register', component: RegisterComponent },
   { path: '**', redirectTo: 'login' },
 ];
 
